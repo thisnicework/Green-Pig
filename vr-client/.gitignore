@@ -1,0 +1,12 @@
+# Unreal 생성물
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.xcodeproj/
+*.xcworkspace/
+*.DS_Store

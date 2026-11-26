@@ -1,6 +1,8 @@
 #include "PigVisualizer.h"
 
 #include "PigActor.h"
+#include "GrasslandActor.h"
+#include "Kismet/GameplayStatics.h"
 #include "Camera/CameraActor.h"
 #include "Camera/CameraComponent.h"
 #include "Components/SceneComponent.h"
@@ -44,6 +46,14 @@ void APigVisualizer::BeginPlay()
 	if (!World)
 	{
 		return;
+	}
+
+	// 초원 맵이 없으면 생성 (레벨에 GrasslandActor를 직접 두면 그것을 사용)
+	if (!UGameplayStatics::GetActorOfClass(World, AGrasslandActor::StaticClass()))
+	{
+		FActorSpawnParameters GrassParams;
+		GrassParams.Owner = this;
+		World->SpawnActor<AGrasslandActor>(AGrasslandActor::StaticClass(), FVector::ZeroVector, FRotator::ZeroRotator, GrassParams);
 	}
 
 	// 헤드셋 시점 역할의 카메라: 눈높이, 수평 화각(FovDeg)

@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.5",
+	"EngineAssociation": "5.8",
 	"Category": "",
 	"Description": "Green Pig: 전시 비주얼 프로토타입 (초원 맵 + 돼지 오버레이)",
 	"Modules": [

@@ -24,7 +24,7 @@ vr-client/
 
 ## 처음 여는 방법 (Mac 또는 PC 공통)
 
-1. 언리얼 엔진 **5.5**를 설치합니다. 다른 5.x 버전이 설치돼 있으면 `GreenPig.uproject` 우클릭 → **Switch Engine Version**으로 맞추거나, 파일의 `EngineAssociation` 값을 설치 버전으로 바꿉니다.
+1. 언리얼 엔진 **5.8**를 설치합니다. 다른 5.x 버전이 설치돼 있으면 `GreenPig.uproject` 우클릭 → **Switch Engine Version**으로 맞추거나, 파일의 `EngineAssociation` 값을 설치 버전으로 바꿉니다.
 2. `GreenPig.uproject`를 더블클릭해서 엽니다.
    - "Would you like to rebuild the game modules?" 가 나오면 **Yes**를 누릅니다. 처음 한 번 컴파일하는 데 몇 분 걸립니다.
    - Mac: 프로젝트 파일 우클릭 → **Generate Xcode Project**가 먼저 필요할 수 있습니다 (Xcode 설치 필요).
@@ -83,7 +83,7 @@ vr-client/
 
 ## 주의
 
-- 이 코드는 Unreal 5.5 기준으로 작성했고, 이 환경에서는 **컴파일하지 않았습니다.** 엔진 버전이나 헤더 경로가 다르면 컴파일 에러가 날 수 있으니 로그를 공유해 주세요.
+- 이 코드는 Unreal 5.8 기준으로 작성했고, 이 환경에서는 **컴파일하지 않았습니다.** 엔진 버전이나 헤더 경로가 다르면 컴파일 에러가 날 수 있으니 로그를 공유해 주세요.
 - 돼지 색이 바뀌지 않으면 `PigActor.cpp`의 `ApplyColor`에서 머티리얼 파라미터 이름("Color")을 확인하세요.
 - 바이너리 에셋(.uasset, .umap)을 나중에 추가하면 Git LFS를 사용하세요.
 - Windows에서 생성된 `Binaries/`, `Intermediate/`, `.sln`은 Mac에서 쓸 수 없으므로 옮기지 마세요. 소스만 옮기면 됩니다.
